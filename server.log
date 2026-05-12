@@ -1,0 +1,20 @@
+
+> smart-doctor-connect-ai@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1843ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.5s (599 modules)
+ ✓ Compiled in 729ms (284 modules)
+ GET / 200 in 7291ms
+ ○ Compiling /doctors ...
+ ✓ Compiled /doctors in 3.9s (606 modules)
+ ✓ Compiled /search in 379ms (626 modules)
+ GET /search 200 in 526ms
+ GET / 200 in 58ms
+ GET /search 200 in 38ms
+ GET /search 200 in 38ms
