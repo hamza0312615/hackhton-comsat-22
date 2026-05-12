@@ -86,20 +86,24 @@ export default function DashboardPage() {
                ) : (
                    <div className="space-y-4">
                        {appointments.map(apt => (
-                           <div key={apt.id} className="p-4 rounded-xl border border-slate-100 bg-slate-50 text-sm flex flex-col gap-2">
+                           <div key={apt.id} className="p-5 rounded-2xl border border-slate-100 bg-white hover:bg-slate-50 transition-colors shadow-sm text-sm flex flex-col gap-3">
                                <div className="flex justify-between items-start">
                                    <div>
-                                       <p className="font-bold text-slate-900">{apt.patientName} <span className="text-slate-500 font-normal">with</span> {apt.doctorName}</p>
-                                       <p className="text-slate-500">{apt.timeSlot} • {apt.consultationType}</p>
+                                       <p className="font-bold text-slate-900 text-base">{apt.patientName}</p>
+                                       <p className="text-slate-500 font-medium">with {apt.doctorName}</p>
                                    </div>
                                    <StatusBadge status={apt.status} type="appointment" />
                                </div>
-                               <div className="flex justify-between items-center mt-2 pt-2 border-t border-slate-200">
-                                   <p className="text-xs text-slate-500 truncate max-w-[200px]">&quot;{apt.symptoms}&quot;</p>
+                               <div className="bg-slate-50 p-2.5 rounded-lg border border-slate-100 flex justify-between items-center text-xs text-slate-600 font-medium">
+                                  <span>{apt.timeSlot}</span>
+                                  <span>{apt.consultationType}</span>
+                               </div>
+                               <div className="flex justify-between items-center mt-1">
+                                   <p className="text-xs text-slate-500 truncate max-w-[200px] italic">&quot;{apt.symptoms}&quot;</p>
                                    {apt.status === 'Pending' && (
                                        <div className="flex gap-2">
-                                           <button onClick={() => handleApptStatus(apt.id, 'Confirmed')} className="text-xs bg-emerald-100 text-emerald-700 px-2 py-1 rounded hover:bg-emerald-200">Confirm</button>
-                                           <button onClick={() => handleApptStatus(apt.id, 'Cancelled')} className="text-xs bg-red-100 text-red-700 px-2 py-1 rounded hover:bg-red-200">Cancel</button>
+                                           <button onClick={() => handleApptStatus(apt.id, 'Confirmed')} className="text-xs font-bold bg-emerald-100 text-emerald-700 px-3 py-1.5 rounded-lg hover:bg-emerald-200 transition-colors">Confirm</button>
+                                           <button onClick={() => handleApptStatus(apt.id, 'Cancelled')} className="text-xs font-bold bg-red-100 text-red-700 px-3 py-1.5 rounded-lg hover:bg-red-200 transition-colors">Cancel</button>
                                        </div>
                                    )}
                                </div>

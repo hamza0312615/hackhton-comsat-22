@@ -42,12 +42,12 @@ export default function DoctorProfilePage() {
           <ArrowLeft className="w-4 h-4" /> Back
         </button>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12">
             <div className="lg:col-span-2">
                 <DoctorProfile doctor={doctor} />
             </div>
             <div className="lg:col-span-1">
-                <div className="sticky top-24">
+                <div className="sticky top-24 pt-2">
                    <AppointmentForm doctor={doctor} />
                 </div>
             </div>

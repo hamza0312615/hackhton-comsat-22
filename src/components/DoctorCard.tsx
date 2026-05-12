@@ -10,9 +10,9 @@ interface DoctorCardProps {
 
 export function DoctorCard({ doctor, matchScore }: DoctorCardProps) {
   return (
-    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col h-full group">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col h-full group relative">
       <div className="p-6 flex-grow">
-        <div className="flex justify-between items-start mb-4">
+        <div className="flex justify-between items-start mb-5">
           <div className="flex items-center gap-4">
             <div className="w-16 h-16 rounded-full bg-slate-200 overflow-hidden border-2 border-white shadow-sm shrink-0 flex items-center justify-center text-slate-400 font-bold text-xl">
                {/* Fallback to initials since images aren't available */}
@@ -56,10 +56,10 @@ export function DoctorCard({ doctor, matchScore }: DoctorCardProps) {
         </div>
       </div>
 
-      <div className="px-6 py-4 border-t border-slate-50 bg-slate-50/50 mt-auto">
+      <div className="px-6 py-5 border-t border-slate-100 bg-slate-50/50 mt-auto">
         <Link
           href={`/doctor/${doctor.id}`}
-          className="block w-full py-2.5 text-center text-sm font-bold text-white bg-blue-600 rounded-xl hover:bg-blue-700 transition-colors shadow-sm"
+          className="block w-full py-3 text-center text-sm font-bold text-blue-700 bg-blue-100/50 rounded-xl hover:bg-blue-600 hover:text-white transition-colors shadow-sm"
         >
           View Profile & Book
         </Link>
